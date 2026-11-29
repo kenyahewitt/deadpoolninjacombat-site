@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="Bot Risk Rules Pack — a concise trading-bot risk rulebook. $12, or free with any Cyber Monday bundle on Nov 30, 2026. Not financial advice.">
+    <title>Bot Risk Rules Pack — Deadpool Ninja Combat</title>
+    <link rel="canonical" href="https://deadpoolninjacombat.store/bot-risk-rules-pack.html">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+      :root { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; background: #050308; color: #f5ece4; font-family: Inter, sans-serif; }
+      header, main, footer { width: min(780px, calc(100% - 40px)); margin: 0 auto; }
+      header { padding: 28px 0; border-bottom: 1px solid #ffd40055; display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
+      header a { color: #ffd400; text-decoration: none; letter-spacing: 0.12em; text-transform: uppercase; font-size: 12px; }
+      h1 { font-size: clamp(36px, 7vw, 56px); font-weight: 800; letter-spacing: -0.04em; line-height: 0.95; margin: 36px 0 12px; color: #ffd400; }
+      .kicker { margin: 28px 0 0; color: #ff8a2a; font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+      .price { font-size: 2rem; font-weight: 800; margin: 8px 0; }
+      .offer { display: inline-block; margin-left: 10px; font-size: .75rem; padding: 2px 8px; border-radius: 999px; background: #ffd400; color: #1a0b0b; font-weight: 800; vertical-align: middle; }
+      .alt { color: #cfc0a8; font-size: 14px; margin: 0 0 16px; }
+      .count { display: inline-block; margin: 0 0 16px; padding: 6px 12px; border-radius: 999px; background: #ffffff12; font-variant-numeric: tabular-nums; font-weight: 600; font-size: 14px; }
+      h2 { font-size: 18px; margin: 32px 0 10px; color: #fff; }
+      p, li { color: #cfc0a8; line-height: 1.65; font-size: 15px; }
+      .buy { display: inline-block; margin: 8px 8px 8px 0; padding: 10px 16px; border-radius: 999px; background: #ff8a2a; color: #1a0b0b; font-weight: 800; text-decoration: none; }
+      .buy[aria-disabled="true"], button.buy { background: #333; color: #bbb; cursor: not-allowed; border: 0; }
+      .preview-link { display: inline-block; margin: 8px 8px 8px 0; padding: 10px 16px; border-radius: 999px; border: 1px solid #ffd40088; color: #ffd400; text-decoration: none; font-weight: 700; font-size: 14px; }
+      .ended, .teaser-note { display: none; }
+      body.cm-state-ended .listing-sale { display: none; }
+      body.cm-state-ended .ended { display: block; }
+      body.cm-state-teaser .teaser-note { display: block; }
+      body.cm-state-live .teaser-note { display: none; }
+      body.cm-state-teaser a.buy { display: none; }
+      body.cm-state-live button.buy { display: none; }
+      body.cm-state-ended a.buy, body.cm-state-ended button.buy { display: none; }
+      footer { padding: 48px 0 64px; color: #8a8a8a; font-size: 12px; }
+      footer a { color: #ffd400; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="/">DNTC</a>
+      <nav><a href="/#seasonPromo">Sale</a> · <a href="marketplace.html">Marketplace</a> · <a href="terms.html">Terms</a></nav>
+    </header>
+    <main>
+      <div class="ended">
+        <p class="kicker">Cyber Monday</p>
+        <h1>This add-on window has ended.</h1>
+        <p>The 24-hour Cyber Monday sale closed at 11:59 PM ET on Nov 30, 2026. The three store packs are back at regular price on the <a href="/#seasonPromo" style="color:#ffd400">homepage</a>.</p>
+      </div>
+      <div class="listing-sale">
+        <p class="kicker">Cyber Monday digital add-on</p>
+        <h1>Bot Risk Rules Pack</h1>
+        <p class="price">$12 <span class="offer">or free with any bundle</span></p>
+        <p class="alt">Full price $12. Included free when you request any Cyber Monday bundle: Trench Starter Kit, Trap Tape Script Pack, or Faceless Shorts Raid. Not financial advice.</p>
+        <p class="count" id="cmCount" aria-live="polite"></p>
+        <p class="teaser-note">Checkout opens Nov 30 at 12:00 AM ET and runs for 24 hours.</p>
+        <button class="buy" type="button" disabled>Opens Nov 30</button>
+        <a class="buy" href="https://x.com/furbi59360" target="_blank" rel="noopener noreferrer">Request this pack</a>
+        <a class="preview-link" href="packs/bot-risk-rules-pack-preview.pdf">Preview (1 page)</a>
+
+        <h2>What’s in the pack</h2>
+        <p>A concise PDF rulebook plus a copy-paste example config, delivered after you request the pack and payment is confirmed. It covers the hard limits a trading bot should never turn off:</p>
+        <ul>
+          <li>Per-trade cap and total-open cap</li>
+          <li>One open sleeve at a time</li>
+          <li>Stops, including a tighter early-tier stop, and flatten-on-slippage</li>
+          <li>Daily halt</li>
+          <li>KILL file (a local switch that blocks new buys)</li>
+          <li>Rugcheck before every buy</li>
+          <li>Liquidity floor, with an optional launch-curve path that still needs a fast exit</li>
+          <li>Bot-farm / clone skip, including factory-band lookalikes and brand-costume names</li>
+          <li>Breakeven lock</li>
+          <li>Exploit-coin skip for tokens named after a recent hack</li>
+        </ul>
+        <p>The full pack also includes a take-profit and time-exit pair, a logging rule, and a one-page checklist. The numbers inside are example starter limits you can tighten for your own capital.</p>
+
+        <h2>Price</h2>
+        <p>Standalone list price is <strong>$12</strong>. It is also <strong>free with any of the three Cyber Monday bundles</strong>. This add-on is not discounted on its own.</p>
+
+        <h2>What this is not</h2>
+        <p>This is not a live bot, a signal service, or wallet access. It does not include seed phrases, private keys, or anyone else’s config paths. It makes no performance claims. It is not financial advice. You are responsible for your own settings and funds.</p>
+
+        <h2>How to buy</h2>
+        <p>Request the pack (or any bundle) on <a href="https://x.com/furbi59360" style="color:#ffd400">X / @furbi59360</a>. Payment is confirmed with you before anything is charged, and the full PDF plus example config are sent after that. The one-page preview above is not the full pack.</p>
+      </div>
+    </main>
+    <footer>Deadpool Ninja Combat · 2026 · <a href="https://x.com/furbi59360">@furbi59360</a></footer>
+    <script>
+      (function(){
+        window.CM_PACK_PUBLISHED = true;
+        var start = Date.parse('2026-11-30T00:00:00-05:00');
+        var end = Date.parse('2026-12-01T00:00:00-05:00');
+        var c = document.getElementById('cmCount');
+        function stateAt(n){ if (n < start) return 'teaser'; if (n < end) return 'live'; return 'ended'; }
+        function f(ms){var s=Math.max(0,Math.floor(ms/1000)),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=s%60;return d+'d '+h+'h '+m+'m '+x+'s';}
+        function apply(){
+          var n=Date.now();
+          var state=stateAt(n);
+          document.body.className = 'cm-state-'+state;
+          if (!c) return;
+          if (state==='teaser') c.textContent = 'Sale starts in ' + f(start-n);
+          else if (state==='live') c.textContent = 'Sale ends in ' + f(end-n);
+          else c.textContent = '';
+        }
+        apply();
+        setInterval(apply, 1000);
+      })();
+    </script>
+    <script src="/track.js?v=20261018" defer></script>
+  </body>
+</html>
