@@ -49,5 +49,71 @@
       "status": "beta",
       "notes": "Pending Devon's publish in Roblox Studio. No Roblox URL invented. No cover image exists yet on the Combat site or repo."
     }
+  ],
+  "digital_packs_updated": "2026-12-06",
+  "digital_packs_checkout": "Request on X / @furbi59360. Payment is confirmed before anything is charged. These USD packs are not sold through the Phantom SOL storefront.",
+  "digital_packs": [
+    {
+      "id": "holiday-trench-bundle",
+      "title": "Holiday Trench Bundle",
+      "description": "Trench Starter Kit plus the Bot Risk Rules Pack. Plain-language safety guide and checklists, plus the hard-limits PDF and example config. No keys, no bot access, no live trading. Not financial advice.",
+      "items": [
+        "trench-starter-kit",
+        "bot-risk-rules-pack"
+      ],
+      "compare_at_usd": 41,
+      "price_usd": 29,
+      "window": "Order by Dec 15, 2026 for Christmas. Ends 11:59 PM ET Dec 15.",
+      "checkout": "https://x.com/furbi59360",
+      "status": "live"
+    },
+    {
+      "id": "holiday-creator-bundle",
+      "title": "Holiday Creator Bundle",
+      "description": "Trap Tape Script Pack (10+ finished faceless Shorts scripts) plus the Trench Starter Kit and the Bot Risk Rules Pack.",
+      "items": [
+        "trap-tape-script-pack",
+        "trench-starter-kit",
+        "bot-risk-rules-pack"
+      ],
+      "compare_at_usd": 140,
+      "price_usd": 99,
+      "window": "Order by Dec 15, 2026 for Christmas. Ends 11:59 PM ET Dec 15.",
+      "checkout": "https://x.com/furbi59360",
+      "status": "live"
+    },
+    {
+      "id": "trench-starter-kit",
+      "title": "Trench Starter Kit",
+      "description": "Plain-language safety guide and checklists the Furbi bots already use. No keys, no bot access, no live trading.",
+      "price_usd": 29,
+      "checkout": "https://x.com/furbi59360",
+      "status": "live"
+    },
+    {
+      "id": "trap-tape-script-pack",
+      "title": "Trap Tape Script Pack",
+      "description": "10+ finished faceless crypto-explainer Shorts scripts: titles, hooks, voiceover, captions, thumbnail notes.",
+      "price_usd": 99,
+      "checkout": "https://x.com/furbi59360",
+      "status": "live"
+    },
+    {
+      "id": "faceless-shorts-raid",
+      "title": "Faceless Shorts Raid",
+      "description": "Three finished 30–45s explainer Shorts, done for you: script, captions, and thumbnail brief, ready to post.",
+      "price_usd": 249,
+      "checkout": "https://x.com/furbi59360",
+      "status": "live"
+    },
+    {
+      "id": "bot-risk-rules-pack",
+      "title": "Bot Risk Rules Pack",
+      "description": "A concise PDF of hard bot limits plus an example config. Not financial advice.",
+      "price_usd": 12,
+      "listing_url": "https://deadpoolninjacombat.store/bot-risk-rules-pack.html",
+      "checkout": "https://x.com/furbi59360",
+      "status": "live"
+    }
   ]
 }

@@ -30,107 +30,91 @@
         </nav>
         <a class="chrome-x" href="https://x.com/furbi59360" target="_blank" rel="noopener noreferrer">X / @furbi59360</a>
       </header>
-      <!-- Cyber Monday sale: 24 hours, Nov 30 2026 12:00 AM–11:59 PM ET. Client-side date gate in America/New_York (fixed -05:00 offset; EST on this date). -->
-      <section id="seasonPromo" class="season-promo cm-sale" aria-label="Cyber Monday sale">
+      <!-- Christmas drop: Order by Dec 15, 2026 for Christmas. Window ends 11:59 PM ET Dec 15 (EST / UTC-5). Digital packs; request on X / @furbi59360. -->
+      <section id="seasonPromo" class="season-promo xmas-drop" aria-label="Order by Dec 15 for Christmas">
         <style>
-          .season-promo{margin:12px auto;max-width:1100px;padding:16px 20px;border-radius:14px;background:linear-gradient(135deg,#1a0b0b,#2b1206 60%,#120814);border:1px solid #ff7a1a55;color:#f5ece4;font-family:inherit;text-align:center}
-          .season-promo h2{margin:0 0 6px;font-size:1.25rem;color:#ff8a2a;letter-spacing:.02em}
-          .season-promo p{margin:4px 0;font-size:.95rem;opacity:.92}
-          .season-promo .sp-count{display:inline-block;margin-top:8px;padding:6px 12px;border-radius:999px;background:#ffffff12;font-variant-numeric:tabular-nums;font-weight:600}
-          .season-promo a{color:#ffb070;font-weight:600}
-          .bf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:16px 0 10px;text-align:left}
-          .bf-card{background:#ffffff10;border:1px solid #ff7a1a44;border-radius:12px;padding:14px 16px}
-          .bf-card h3{margin:0 0 6px;color:#ffb070;font-size:1.05rem}
-          .bf-card p{margin:0 0 10px;font-size:.88rem;opacity:.92}
-          .bf-card .was{text-decoration:line-through;opacity:.65;margin-right:8px;font-size:.95rem}
-          .bf-card .now{font-size:1.4rem;font-weight:800;color:#fff}
-          .bf-card .off{display:inline-block;margin-left:8px;font-size:.75rem;padding:2px 8px;border-radius:999px;background:#ff7a1a;color:#1a0b0b;font-weight:800}
-          .bf-card a.bf-buy{display:inline-block;margin-top:10px;padding:8px 14px;border-radius:999px;background:#ff8a2a;color:#1a0b0b !important;font-weight:800;text-decoration:none}
-          .bf-card button.bf-buy{display:inline-block;margin-top:10px;padding:8px 14px;border-radius:999px;background:#333;color:#bbb;font-weight:800;border:0;cursor:not-allowed}
-          .cm-kicker{margin:0 0 6px;font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#ffd400}
-          .cm-free-badge{display:inline-block;margin:8px 8px 0 0;padding:3px 8px;border-radius:999px;background:#ffd400;color:#1a0b0b;font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
-          .cm-alt{display:block;margin-top:6px;font-size:.8rem;opacity:.8}
-          .cm-sale.cm-state-ended .cm-sale-only{display:none !important}
-          .cm-sale.cm-state-teaser .cm-live-only,.cm-sale.cm-state-ended .cm-live-only{display:none !important}
-          .cm-sale.cm-state-live .cm-teaser-only,.cm-sale.cm-state-ended .cm-teaser-only{display:none !important}
-          .cm-sale.cm-state-teaser .cm-ended-only,.cm-sale.cm-state-live .cm-ended-only{display:none !important}
+          .xmas-drop{margin:12px auto;max-width:1100px;padding:18px 20px 16px;border-radius:14px;background:linear-gradient(135deg,#1a0b0b,#3a1010 45%,#1a1408 100%);border:1px solid #ffd40066;color:#f5ece4;font-family:inherit;text-align:center}
+          .xmas-drop .xm-kicker{margin:0 0 6px;font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#ffd400}
+          .xmas-drop h2{margin:0 0 6px;font-size:1.35rem;color:#ff8a2a;letter-spacing:.02em}
+          .xmas-drop .xm-sub{margin:4px auto 0;max-width:46rem;font-size:.95rem;opacity:.92}
+          .xmas-drop .xm-sub a{color:#ffd400;font-weight:600}
+          .xmas-drop .xm-count{display:inline-block;margin-top:10px;padding:6px 14px;border-radius:999px;background:#ffffff12;border:1px solid #ffd40044;font-variant-numeric:tabular-nums;font-weight:700;color:#ffd400}
+          .xmas-drop .bf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:16px 0 8px;text-align:left}
+          .xmas-drop .bf-card{background:#ffffff10;border:1px solid #ffd40044;border-radius:12px;padding:14px 16px}
+          .xmas-drop .bf-card h3{margin:0 0 6px;color:#ffd400;font-size:1.05rem}
+          .xmas-drop .bf-card p{margin:0 0 10px;font-size:.88rem;opacity:.92}
+          .xmas-drop .bf-card .was{text-decoration:line-through;opacity:.65;margin-right:8px;font-size:.95rem}
+          .xmas-drop .bf-card .now{font-size:1.4rem;font-weight:800;color:#fff}
+          .xmas-drop .bf-card .off{display:inline-block;margin-left:8px;font-size:.75rem;padding:2px 8px;border-radius:999px;background:#ffd400;color:#1a0b0b;font-weight:800}
+          .xmas-drop .bf-card a.bf-buy{display:inline-block;margin-top:10px;padding:8px 14px;border-radius:999px;background:#ff8a2a;color:#1a0b0b !important;font-weight:800;text-decoration:none}
+          .xmas-drop .xm-note{margin:8px 0 0;font-size:.78rem;opacity:.75}
+          .xmas-drop.xm-ended .xm-live{display:none !important}
+          .xmas-drop.xm-ended .xm-over{display:block !important}
+          .xmas-drop .xm-over{display:none}
+          .xmas-drop.xm-ended article.xm-holiday{display:none !important}
         </style>
-        <p class="cm-kicker cm-sale-only">Cyber Monday · 24 hours only</p>
-        <h2 id="spTitle">
-          <span class="cm-teaser-only">Cyber Monday starts tomorrow</span>
-          <span class="cm-live-only">Cyber Monday sale · Live now through Nov 30</span>
-          <span class="cm-ended-only">Digital packs</span>
-        </h2>
-        <p id="spBody">
-          <span class="cm-teaser-only">Tomorrow, Nov 30, 12:00 AM–11:59 PM ET: the three store bundles return at Black Friday prices, plus the Bot Risk Rules Pack at $12 — or free with any bundle. Request a pack on X; payment is confirmed before anything is charged.</span>
-          <span class="cm-live-only">The three store bundles are at Black Friday prices for 24 hours, and the Bot Risk Rules Pack is $12 — or free with any bundle. Request a pack on X; payment is confirmed before anything is charged. Game Vault play stays free; licensed downloads are on the <a href="https://store.deadpoolninjacombat.store" target="_blank" rel="noopener noreferrer">Phantom storefront ↗</a>.</span>
-          <span class="cm-ended-only">The Cyber Monday window has ended. These packs are back at regular price. Request a pack on X; payment is confirmed before anything is charged.</span>
-        </p>
+        <p class="xm-kicker xm-live">Order by Dec 15 for Christmas</p>
+        <p class="xm-kicker xm-over">Digital packs</p>
+        <h2 class="xm-live">Last call for Christmas: order by Dec 15.</h2>
+        <h2 class="xm-over">The Dec 15 Christmas cutoff has passed.</h2>
+        <p class="xm-sub xm-live">Get a Deadpool Ninja Combat holiday bundle in time to give it on the 25th. These are digital packs — after you request one on X and payment is confirmed, they’re ready to give. No shipping wait.</p>
+        <p class="xm-sub xm-over">The Christmas order window has closed. Packs are still available at regular price. Request a pack on X; payment is confirmed before anything is charged.</p>
         <div class="bf-grid" id="bfDrop">
+          <article class="bf-card xm-holiday" data-sku="holiday-trench-bundle">
+            <h3>Holiday Trench Bundle</h3>
+            <p>Trench Starter Kit plus the Bot Risk Rules Pack. Plain-language safety guide and checklists, plus the hard-limits PDF and example config. No keys, no bot access, no live trading. Not financial advice.</p>
+            <div><span class="was">$41</span><span class="now">$29</span><span class="off">Christmas</span></div>
+            <a class="bf-buy" href="https://x.com/furbi59360" target="_blank" rel="noopener noreferrer">Request this bundle</a>
+          </article>
+          <article class="bf-card xm-holiday" data-sku="holiday-creator-bundle">
+            <h3>Holiday Creator Bundle</h3>
+            <p>Trap Tape Script Pack (10+ finished faceless Shorts scripts) plus the Trench Starter Kit and the Bot Risk Rules Pack.</p>
+            <div><span class="was">$140</span><span class="now">$99</span><span class="off">Christmas</span></div>
+            <a class="bf-buy" href="https://x.com/furbi59360" target="_blank" rel="noopener noreferrer">Request this bundle</a>
+          </article>
           <article class="bf-card" data-sku="trench-starter-kit">
             <h3>Trench Starter Kit</h3>
             <p>Plain-language safety guide and checklists the Furbi bots already use. No keys, no bot access, no live trading.</p>
-            <div class="cm-sale-only"><span class="was">$29</span><span class="now">$19</span><span class="off">Cyber Monday</span></div>
-            <div class="cm-ended-only"><span class="now">$29</span></div>
-            <span class="cm-free-badge cm-sale-only">Includes Bot Risk Rules Pack free</span>
-            <a class="bf-buy cm-live-only cm-ended-only" href="https://x.com/furbi59360" target="_blank" rel="noopener noreferrer">Request this pack</a>
-            <button class="bf-buy cm-teaser-only" type="button" disabled>Opens Nov 30</button>
+            <div><span class="now">$29</span></div>
+            <a class="bf-buy" href="https://x.com/furbi59360" target="_blank" rel="noopener noreferrer">Request this pack</a>
           </article>
           <article class="bf-card" data-sku="trap-tape-script-pack">
             <h3>Trap Tape Script Pack</h3>
             <p>10+ finished faceless crypto-explainer Shorts scripts: titles, hooks, voiceover, captions, thumbnail notes.</p>
-            <div class="cm-sale-only"><span class="was">$99</span><span class="now">$69</span><span class="off">Cyber Monday</span></div>
-            <div class="cm-ended-only"><span class="now">$99</span></div>
-            <span class="cm-free-badge cm-sale-only">Includes Bot Risk Rules Pack free</span>
-            <a class="bf-buy cm-live-only cm-ended-only" href="https://x.com/furbi59360" target="_blank" rel="noopener noreferrer">Request this pack</a>
-            <button class="bf-buy cm-teaser-only" type="button" disabled>Opens Nov 30</button>
+            <div><span class="now">$99</span></div>
+            <a class="bf-buy" href="https://x.com/furbi59360" target="_blank" rel="noopener noreferrer">Request this pack</a>
           </article>
           <article class="bf-card" data-sku="faceless-shorts-raid">
             <h3>Faceless Shorts Raid</h3>
             <p>Three finished 30–45s explainer Shorts, done for you: script, captions, and thumbnail brief, ready to post.</p>
-            <div class="cm-sale-only"><span class="was">$249</span><span class="now">$179</span><span class="off">Cyber Monday</span></div>
-            <div class="cm-ended-only"><span class="now">$249</span></div>
-            <span class="cm-free-badge cm-sale-only">Includes Bot Risk Rules Pack free</span>
-            <a class="bf-buy cm-live-only cm-ended-only" href="https://x.com/furbi59360" target="_blank" rel="noopener noreferrer">Request this pack</a>
-            <button class="bf-buy cm-teaser-only" type="button" disabled>Opens Nov 30</button>
+            <div><span class="now">$249</span></div>
+            <a class="bf-buy" href="https://x.com/furbi59360" target="_blank" rel="noopener noreferrer">Request this pack</a>
           </article>
-          <article class="bf-card cm-sale-only" data-sku="bot-risk-rules-pack">
+          <article class="bf-card" data-sku="bot-risk-rules-pack">
             <h3>Bot Risk Rules Pack</h3>
             <p>A concise PDF of hard bot limits: caps, stops, a daily halt, a KILL file, rugcheck, a liquidity floor, clone skips, a breakeven lock, and an exploit-coin skip — plus an example config. Not financial advice.</p>
-            <div><span class="now">$12</span><span class="off">or free with any bundle</span></div>
-            <span class="cm-alt">Full price $12. Included free when you request any bundle above.</span>
-            <a class="bf-buy cm-sale-only" href="bot-risk-rules-pack.html">View listing</a>
-            <a class="bf-buy cm-live-only" href="https://x.com/furbi59360" target="_blank" rel="noopener noreferrer">Request this pack</a>
-            <button class="bf-buy cm-teaser-only" type="button" disabled>Opens Nov 30</button>
+            <div><span class="now">$12</span></div>
+            <span class="xm-note xm-live">Included in both holiday bundles through Dec 15. <a href="bot-risk-rules-pack.html">View listing</a></span>
+            <span class="xm-note xm-over"><a href="bot-risk-rules-pack.html">View listing</a></span>
+            <a class="bf-buy" href="https://x.com/furbi59360" target="_blank" rel="noopener noreferrer">Request this pack</a>
           </article>
         </div>
-        <span class="sp-count" id="spCount" aria-live="polite"></span>
+        <span class="xm-count" id="spCount" aria-live="polite"></span>
+        <p class="xm-note xm-live">Holiday Trench Bundle $29 (Trench Starter Kit + Bot Risk Rules Pack, compare $41). Holiday Creator Bundle $99 (Trap Tape Script Pack + Trench Starter Kit + Bot Risk Rules Pack, compare $140). Request on X / @furbi59360; payment is confirmed before anything is charged.</p>
         <script>
           (function(){
-            // Published Cyber Monday sale. Window is America/New_York; Nov 30 2026 is EST (UTC-5).
-            window.CM_PACK_PUBLISHED = true;
-            window.CM_PACK_BUNDLE_FREE = true;
-            window.CM_PACK_PRICE = 12;
-            var start = Date.parse('2026-11-30T00:00:00-05:00');
-            var end = Date.parse('2026-12-01T00:00:00-05:00');
+            // Published Christmas drop. Window ends 11:59 PM ET Dec 15, 2026 (EST / UTC-5).
+            var end = Date.parse('2026-12-16T00:00:00-05:00');
             var el = document.getElementById('seasonPromo');
             var c = document.getElementById('spCount');
             if (!el) return;
-            function stateAt(n){
-              if (n < start) return 'teaser';
-              if (n < end) return 'live';
-              return 'ended';
-            }
             function f(ms){var s=Math.max(0,Math.floor(ms/1000)),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=s%60;return d+'d '+h+'h '+m+'m '+x+'s';}
             function apply(){
               var n=Date.now();
-              var state=stateAt(n);
-              el.classList.remove('cm-state-teaser','cm-state-live','cm-state-ended');
-              el.classList.add('cm-state-'+state);
+              var live=n<end;
+              el.classList.toggle('xm-ended', !live);
               if (!c) return;
-              if (state==='teaser') c.textContent='Sale starts in '+f(start-n);
-              else if (state==='live') c.textContent='Sale ends in '+f(end-n);
-              else c.textContent='Cyber Monday has ended.';
+              c.textContent = live ? 'Order by Dec 15 — '+f(end-n)+' left' : 'Christmas order window has ended.';
             }
             apply();
             setInterval(apply,1000);
